@@ -34,6 +34,8 @@ The program allows Player 2 a maximum of **6 guesses per round**. Each unsuccess
 
 Player input is converted to lowercase when entering the word and guesses, while the play-again response is converted to uppercase.
 
+[Here is a link to test these projects](https://github.com/Royalj25/TestingTutorial)
+
 ---
 
 ## 👀 Check Out My Other Projects!
